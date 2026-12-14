@@ -1,0 +1,48 @@
+{
+    "legs": [
+        {
+            "id": "A",
+            "origin": "S1",
+            "destination": "S2",
+            "depart": 0,
+            "arrive": 10
+        },
+        {
+            "id": "B",
+            "origin": "S2",
+            "destination": "S3",
+            "depart": 25,
+            "arrive": 35
+        },
+        {
+            "id": "C",
+            "origin": "S3",
+            "destination": "S4",
+            "depart": 50,
+            "arrive": 60
+        },
+        {
+            "id": "D",
+            "origin": "S4",
+            "destination": "S5",
+            "depart": 75,
+            "arrive": 85
+        }
+    ],
+    "proposals": {
+        "LONG": [
+            "B",
+            "C",
+            "D"
+        ],
+        "LEFT": [
+            "A",
+            "B"
+        ],
+        "RIGHT": [
+            "C",
+            "D"
+        ]
+    },
+    "updates": []
+}

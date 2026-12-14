@@ -1,0 +1,38 @@
+{
+    "legs": [
+        {
+            "id": "A",
+            "origin": "X",
+            "destination": "Y",
+            "depart": 0,
+            "arrive": 20
+        },
+        {
+            "id": "B",
+            "origin": "Y",
+            "destination": "Z",
+            "depart": 35,
+            "arrive": 90
+        }
+    ],
+    "proposals": {
+        "D": [
+            "A",
+            "B"
+        ]
+    },
+    "updates": [
+        {
+            "name": "connection-14",
+            "leg": "B",
+            "depart": 34,
+            "arrive": 89
+        },
+        {
+            "name": "span-91",
+            "leg": "B",
+            "depart": 35,
+            "arrive": 91
+        }
+    ]
+}

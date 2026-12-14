@@ -20,8 +20,4 @@ python -m unittest discover -s tests -v
 
 Business constraints live in [core/constants.py](./core/constants.py). The implementation uses exhaustive candidate enumeration, which is easy to verify and efficient for the assignment's small input bounds. Candidate plans are ranked by maximum covered legs, fewer crews, minimum total connection wait, then lexicographically sorted duty IDs for deterministic output.
 
-The implementation is split by responsibility: [core/input_validation.py](./core/input_validation.py) parses and validates input, [core/duty_evaluator.py](./core/duty_evaluator.py) checks proposed duty legality, [core/optimizer.py](./core/optimizer.py) chooses the best assignments, [core/plan_validator.py](./core/plan_validator.py) independently validates plan feasibility and reporting, and [core/planner_service.py](./core/planner_service.py) applies cumulative updates and orchestrates planning. [planner.py](./planner.py) remains a small compatibility facade for imports. Code comments and docstrings have been omitted as requested.
-
-## Candidate's written response
-
-Create `DECISIONS.md` yourself. The assignment requests that its three answers be written in your own words and not drafted or rewritten by AI.
+The implementation is split by responsibility: [core/input_validation.py](./core/input_validation.py) parses and validates input, [core/duty_evaluator.py](./core/duty_evaluator.py) checks proposed duty legality, [core/optimizer.py](./core/optimizer.py) chooses the best assignments, [core/plan_validator.py](./core/plan_validator.py) independently validates plan feasibility and reporting, and [core/planner_service.py](./core/planner_service.py) applies cumulative updates and orchestrates planning. [planner.py](./planner.py) remains a small compatibility facade for imports.
